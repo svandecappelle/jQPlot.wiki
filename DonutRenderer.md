@@ -24,8 +24,8 @@
 * **tickRenderer**: [default: _$.jqplot.DonutTickRenderer_] rendering ticks. _(cannot be overriden)_
 
 
+***
+
 ## v2 options:
-* showDataLabels: show data labels on slices.
-* rendererOptions{showDataCategoryOnHover} type: boolean
-If true then display a tooltip on mouse over. The data displayed in tooltip is the category of the point.
-for example: serie1 ["/", 12] -> prints "/" on tooltip.
+* **showDataLabels**: show data labels on slices.
+* **showDataCategoryOnHover**: [default: false] If true then display a tooltip on mouse over. The data displayed in tooltip is the category of the point. for example: serie1 ["/", 12] -> prints "/" on tooltip.
