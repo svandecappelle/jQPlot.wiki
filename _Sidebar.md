@@ -3,7 +3,7 @@
 * [BezierCurveRenderer](#BezierCurveRenderer)
 * [BlockRenderer](#BlockRenderer)
 * [BubbleRenderer](#BubbleRenderer)
-* [DonutRenderer](/DonutRenderer)
+* [DonutRenderer](https://github.com/svandecappelle/jQPlot/wiki/DonutRenderer)
 * [GaugeRenderer](#GaugeRenderer)
 * [LineRenderer](#LineRenderer)
 * [PieRenderer](#PieRenderer)
