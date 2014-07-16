@@ -13,7 +13,12 @@
 
 # Axis
 ## Axis Type
+* Category
+* Date
+* Numbers
+
 ## Formatters
+* Date
 
 ***
 
