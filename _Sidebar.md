@@ -1,3 +1,4 @@
+# GraphRenderer
 * [BarRenderer](#BarRenderer)
 * [BezierCurveRenderer](#BezierCurveRenderer)
 * [BlockRenderer](#BlockRenderer)
@@ -7,3 +8,14 @@
 * [LineRenderer](#LineRenderer)
 * [PieRenderer](#PieRenderer)
 * [PyramidRenderer](#PyramidRenderer)
+
+***
+
+# Axis
+## Axis Type
+## Formatters
+
+***
+
+# 
+
