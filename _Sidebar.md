@@ -3,7 +3,7 @@
 * [BezierCurveRenderer](#BezierCurveRenderer)
 * [BlockRenderer](#BlockRenderer)
 * [BubbleRenderer](#BubbleRenderer)
-* [DonutRenderer](#DonutRenderer)
+* [DonutRenderer](/DonutRenderer)
 * [GaugeRenderer](#GaugeRenderer)
 * [LineRenderer](#LineRenderer)
 * [PieRenderer](#PieRenderer)
