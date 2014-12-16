@@ -1,5 +1,5 @@
 # GraphRenderer
-* [BarRenderer](#BarRenderer)
+* [BarRenderer](https://github.com/svandecappelle/jQPlot/wiki/BarRenderer)
 * [BezierCurveRenderer](#BezierCurveRenderer)
 * [BlockRenderer](#BlockRenderer)
 * [BubbleRenderer](#BubbleRenderer)
