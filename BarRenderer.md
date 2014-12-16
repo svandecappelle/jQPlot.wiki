@@ -4,6 +4,8 @@ It is a renderer for bar charts. It allow a multiples bar vertical / horizontal 
 ## Example
 (Soon)
 
+http://svandecappelle.github.io/jQPlot/demo/plugins/bar/index.html
+
 ## Options:
 (Soon)
 
