@@ -25,4 +25,4 @@
 ***
 
 # Other Plugins
-* [Cursor](#Cursor)
+* [Cursor](https://github.com/svandecappelle/jQPlot/wiki/Cursor)
