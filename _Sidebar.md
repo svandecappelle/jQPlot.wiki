@@ -17,10 +17,12 @@
 * Date
 * Numbers
 
+***
+
 ## Formatters
 * Date
 
 ***
 
-# 
-
+# Other Plugins
+* [Cursor](#Cursor)
