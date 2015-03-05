@@ -6,8 +6,8 @@ Plugin class representing the cursor as displayed on the plot.
 
 | Option | Values | Aim | Default value |
 | ------ | ------ | --- | ------------- |
-| style | The cursor css style | Change the default CSS Style of cursor |  | `"crosshair"` |
-| show |  | Show or hide the cursor |  | `$.jqplot.config.enablePlugins` |
+| style | The cursor css style | Change the default CSS Style of cursor | `"crosshair"` |
+| show |  | Show or hide the cursor | `$.jqplot.config.enablePlugins` |
 | showTooltip |  |  | `true` |
 | followMouse |  |  | `false` |
 | tooltipLocation |  |  | `"se"` |
