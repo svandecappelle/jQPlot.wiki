@@ -12,7 +12,6 @@
 * 54 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/54/bug-fix-for-candlestick-chart-the/diff)
 * 53 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/53/bug-fix-snprintf-g-g-spec/diff)
 * 52 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/52/bug-workaround-for-excanvas-generate/diff)
-* 49 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/49/fix-hang-in-jqplottoimagecanvas/diff)
 * 50 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/50/modified-the-checkintersection/diff)
 
 # Already merged:
@@ -21,6 +20,7 @@
 * 65 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/65/fixing-infinite-loop-in-writewrappedtext/diff) - [show diff](https://github.com/svandecappelle/jQPlot/commit/29f88db7aa43d8648adae314e000902f58374aec)
 * 71 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/71/fix-for-issue-915/diff) - [show diff](https://github.com/svandecappelle/jQPlot/commit/7fb1ddf9179c120a50f8f3c923f402b450efb1b5)
 * 20 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/20/fix-for-issue-611/diff)
+* 49 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/49/fix-hang-in-jqplottoimagecanvas/diff)
 
 # Checking merge possibilities & aim:
 * 15 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/15/changed-the-way-zooming-interacts-with/diff)
