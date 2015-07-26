@@ -2,11 +2,7 @@
 
 * 47 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/47/changing-the-position-of-the-tooltip-to/diff)
 * 62 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/62/pie-chart-not-rendering-when-value-is-100/diff)
-* 71 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/71/fix-for-issue-915/diff)
 * 48 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/48/add-label-support-to-canvas-overlay-lines/diff)
-* 65 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/65/fixing-infinite-loop-in-writewrappedtext/diff)
-* 68 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/68/unbind-events-in-destroy-method/diff)
-* 66 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/66/for-metergaugerenderer-plugin-options-do/diff)
 * 61 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/61/fix-for-issue-513/diff)
 * 20 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/20/fix-for-issue-611/diff)
 * 64 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/64/fix-for-errors-when-bubble-points-have-0/diff)
@@ -21,6 +17,10 @@
 * 50 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/50/modified-the-checkintersection/diff)
 
 # Already merged:
+* 68 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/68/unbind-events-in-destroy-method/diff)
+* 66 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/66/for-metergaugerenderer-plugin-options-do/diff)
+* 65 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/65/fixing-infinite-loop-in-writewrappedtext/diff)
+* 71 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/71/fix-for-issue-915/diff)
 
 # Checking merge possibilities & aim:
 * 15 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/15/changed-the-way-zooming-interacts-with/diff)
