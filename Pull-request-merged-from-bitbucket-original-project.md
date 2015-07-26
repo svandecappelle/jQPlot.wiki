@@ -17,10 +17,10 @@
 * 50 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/50/modified-the-checkintersection/diff)
 
 # Already merged:
-* 68 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/68/unbind-events-in-destroy-method/diff)
-* 66 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/66/for-metergaugerenderer-plugin-options-do/diff)
-* 65 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/65/fixing-infinite-loop-in-writewrappedtext/diff)
-* 71 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/71/fix-for-issue-915/diff)
+* 68 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/68/unbind-events-in-destroy-method/diff) - [show diff](https://github.com/svandecappelle/jQPlot/commit/c39b428a8f031f8328401354eab89c45253d6845)
+* 66 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/66/for-metergaugerenderer-plugin-options-do/diff) - [show diff](https://github.com/svandecappelle/jQPlot/commit/a236479a63be6a974bf90a8a4bb8ef1419bbe3b7)
+* 65 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/65/fixing-infinite-loop-in-writewrappedtext/diff) - [show diff](https://github.com/svandecappelle/jQPlot/commit/29f88db7aa43d8648adae314e000902f58374aec)
+* 71 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/71/fix-for-issue-915/diff) - [show diff](https://github.com/svandecappelle/jQPlot/commit/7fb1ddf9179c120a50f8f3c923f402b450efb1b5)
 
 # Checking merge possibilities & aim:
 * 15 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/15/changed-the-way-zooming-interacts-with/diff)
