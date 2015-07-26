@@ -4,7 +4,6 @@
 * 62 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/62/pie-chart-not-rendering-when-value-is-100/diff)
 * 48 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/48/add-label-support-to-canvas-overlay-lines/diff)
 * 61 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/61/fix-for-issue-513/diff)
-* 20 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/20/fix-for-issue-611/diff)
 * 64 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/64/fix-for-errors-when-bubble-points-have-0/diff)
 * 60 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/60/adding-support-for-autoscaleconstraint-in/diff)
 * 59 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/59/fix-a-bug-that-ignores-the-millisecond/diff)
@@ -21,6 +20,7 @@
 * 66 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/66/for-metergaugerenderer-plugin-options-do/diff) - [show diff](https://github.com/svandecappelle/jQPlot/commit/a236479a63be6a974bf90a8a4bb8ef1419bbe3b7)
 * 65 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/65/fixing-infinite-loop-in-writewrappedtext/diff) - [show diff](https://github.com/svandecappelle/jQPlot/commit/29f88db7aa43d8648adae314e000902f58374aec)
 * 71 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/71/fix-for-issue-915/diff) - [show diff](https://github.com/svandecappelle/jQPlot/commit/7fb1ddf9179c120a50f8f3c923f402b450efb1b5)
+* 20 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/20/fix-for-issue-611/diff)
 
 # Checking merge possibilities & aim:
 * 15 : [Description](https://bitbucket.org/cleonello/jqplot/pull-request/15/changed-the-way-zooming-interacts-with/diff)
