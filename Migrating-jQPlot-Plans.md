@@ -18,6 +18,9 @@ These are topics I can currently come up with we'll have to take of to bring jQP
 - Introduce Coding Guidelines and Style-Guide
  - Linting the code either with JSLint or JSHint; *will help tracking down bugs*
  - Enforce the [Google JavaScript Code Guidelines](http://google.github.io/styleguide/javascriptguide.xml) or something similar
+- Migrate the original BitBucket repository
+ - Pull Requests :+1: 
+ - Issues :question: 
 
 ## Questions
 
