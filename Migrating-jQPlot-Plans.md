@@ -1,6 +1,6 @@
 ## What is this about?
 
-This document contains a list of "todos" to migrate documentation currently on [the original jqplot.com](http://www.jqplot.com/) website over to this wiki.
+Here's a list of "todos" to migrate jqPlot currently on [the original jqplot.com](http://www.jqplot.com/) website over to this repo.
 
 ## Big Plans list
 
