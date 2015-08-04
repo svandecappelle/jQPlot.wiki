@@ -21,7 +21,9 @@ These are topics I can currently come up with we'll have to take of to bring jQP
 - Migrate the original BitBucket repository
  - Pull Requests :+1: 
  - Issues :question:
-- Add informative content to the website
+- Add informative content to the [new jqPlot website](http://svandecappelle.github.io/jQPlot/)
+- Release Plans: how will the software be delivered? :question: 
+- Decide on version system (cf. [semver](http://semver.org/))
 
 ## Questions
 
