@@ -1,0 +1,25 @@
+## What is this about?
+
+This document contains a list of "todos" to migrate documentation currently on [the original jqplot.com](http://www.jqplot.com/) website over to this wiki.
+
+## Big Plans list
+
+These are topics I can currently come up with we'll have to take of to bring jQPlot back from being a Zombie;
+
+**Please extend and add your own ideas here**
+
+- Documentation on this wiki
+ - Getting Started and introduction
+ - Examples
+ - How to contribute and contact us? *Link to the [jqPlot Google mailing list](https://groups.google.com/forum/#!forum/jqplot-users)*
+ - Make a list of other essential pages.
+- Make the API available
+ - Introduce a real API tool which sums up the possibilities of the code; *Will require us to add formal commenting to the code. (cf. [JSdoc](http://usejsdoc.org/))*
+- Introduce Coding Guidelines and Style-Guide
+ - Linting the code either with JSLint or JSHint; *will help tracking down bugs*
+ - Enforce the [Google JavaScript Code Guidelines](http://google.github.io/styleguide/javascriptguide.xml) or something similar
+
+## Questions
+
+- What do we do with Chris Leonello's original license?
+- How time can we realistically invest in jqPlot?
