@@ -28,7 +28,7 @@ These are topics I can currently come up with we'll have to take of to bring jQP
 ## Questions
 
 - What do we do with Chris Leonello's original license?
-- How time can we realistically invest in jqPlot?
+- How much time can we realistically invest in jqPlot?
 - Who can we ask to help out with the migration?
 
 ## Other Sources of people
