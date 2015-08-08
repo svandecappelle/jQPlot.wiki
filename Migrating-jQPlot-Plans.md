@@ -10,7 +10,7 @@ These are topics I can currently come up with we'll have to take of to bring jQP
 
 | Status | Plan | Comment |
 | ---- | ------ | ------- |
-| open | Documentation on this wiki | |
+| open | Documentation on this wiki | *Or somewhere else?* |
 | open | Getting Started and introduction | |
 | open | Documenting examples | |
 | open | How to contribute and contact us? | *Link to the [jqPlot Google mailing list](https://groups.google.com/forum/#!forum/jqplot-users)* |
