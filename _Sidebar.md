@@ -1,6 +1,6 @@
 # On this wiki
 
-* [Pull Requests merged from BitBucket Repo](/svandecappelle/jQPlot/wiki/Pull-request-merged-from-bitbucket-original-project)
+* [Pull Requests from BitBucket Repo](/svandecappelle/jQPlot/wiki/Pull-request-merged-from-bitbucket-original-project)
 * [Migration Plans](/svandecappelle/jQPlot/wiki/Migrating-jQPlot-Plans)
 * [Code Guide Lines](/svandecappelle/jQPlot/wiki/JavaScript-Code-Guidelines)
 * [Changelog](/svandecappelle/jQPlot/wiki/changelog)
