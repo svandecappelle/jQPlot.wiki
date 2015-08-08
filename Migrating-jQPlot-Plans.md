@@ -6,7 +6,7 @@ Here's a list of "todos" to migrate jqPlot currently on [the original jqplot.com
 
 These are topics I can currently come up with we'll have to take of to bring jQPlot back from being a Zombie;
 
-** :cookie: Please extend and add your own ideas here**
+:cookie: **Please extend and add your own ideas here**
 
 | Status | Plan | Comment |
 | ---- | ------ | ------- |
