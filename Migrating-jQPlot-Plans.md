@@ -19,11 +19,12 @@ These are topics I can currently come up with we'll have to take of to bring jQP
  - Linting the code either with JSLint or JSHint; *will help tracking down bugs*
  - Enforce the [Google JavaScript Code Guidelines](http://google.github.io/styleguide/javascriptguide.xml) or something similar
 - Migrate the original BitBucket repository
- - Pull Requests :+1: 
+ - Pull Requests :+1:
  - Issues :question:
 - Add informative content to the [new jqPlot website](http://svandecappelle.github.io/jQPlot/)
 - Release Plans: how will the software be delivered? :question: 
 - Decide on version system (cf. [semver](http://semver.org/))
+- Set up Gitter Instant Messaging for this project: <https://gitter.im>
 
 ## Questions
 
