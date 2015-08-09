@@ -47,7 +47,7 @@ The following command will detach the *gh-pages* branch, and remove everything e
     YourMachine$ git checkout gh-pages
 
 
-## 4 Serve Jekyll pages locally
+## 4. Serve Jekyll pages locally
 
 Instead constantly pushing your changes to GitHub and relaoding http://<Your GitHub User Name>.github.io/jQPlot/, you can let jekyll serve files locally. When you do this, all you have to do is edit and save the file you are working on, and then press reload in your browser.
 
