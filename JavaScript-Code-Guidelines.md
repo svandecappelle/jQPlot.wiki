@@ -15,7 +15,7 @@ Preferably [JSLint](http://www.jslint.com/help.html); As this will help tracking
 ## JSLint rules
 
 ```
-/*jslint browser: true, plusplus: true, nomen: true, white: false */  
+/*jslint browser: true, plusplus: true, nomen: true, white: false, continue: true */  
 /*global $, console, jqPlot */
 ```
 
