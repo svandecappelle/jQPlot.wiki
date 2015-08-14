@@ -72,3 +72,24 @@ This will start a local webserver on port 4000. Just point a web browser to http
 Before starting your editing, read the README.md file in the gh-pages branch as it contains documentation on actually how to work with the jQPlot end user documentation.
 
 You are now ready to work with the documentation and issue Pull-requests back to the *svandecappelle/jQPlot* repository.
+
+# Synchronizing with svandecappelle/jQPlot
+To get synchronized with the core repo,  *svandecappelle/jQPlot*, you need to set up this repository as the *upstream* repo.
+
+First you need to add svandecappelle/jQPlot as the remote repo:
+
+     git remote add upstream https://github.com/svandecappelle/jQPlot
+
+To verify that this is correct, issue *git remote -v*, your output should look like a derivative of the following:
+
+    origin         git@github.com:YourGitHubAccount/jQPlot.git (fetch)
+    origin         git@github.com:YourGitHubAccount/jQPlot.git (push)
+    upstream       https://github.com/svandecappelle/jQPlot (fetch)
+    upstream       https://github.com/svandecappelle/jQPlot (push)
+
+Now the workflow is as follows when you want to sync your own GitHub repository:
+
+1. Pull changes from the upstream: *git pull upstream gh-pages*
+2. Fix merge conflicts, if any
+3. Commit merge: *git commit*
+4. Push to your own remote GitHub repo: *git push*
